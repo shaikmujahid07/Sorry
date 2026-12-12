@@ -85,6 +85,7 @@ lock.onsubmit=async e=>{
     const out=await crypto.subtle.decrypt({name:'AES-GCM',iv},key,ct);
     show(JSON.parse(new TextDecoder().decode(out)));
     lock.remove();hearts();
+    box.insertAdjacentHTML('beforebegin','<p style="text-align:center">Play our song 🎵</p><iframe src="https://www.youtube.com/embed/sRvcwJ_4Tzk?playsinline=1" title="Our song" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media" style="display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:12px;margin-bottom:1.5rem"></iframe>');
   }catch(x){err.textContent='That password didn’t work. Try again.';}
 };
 </script>
